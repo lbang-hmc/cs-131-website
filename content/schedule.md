@@ -119,13 +119,13 @@ See the syllabus's [Attendance](syllabus.md#attendance) section for the full pol
 
 | Date | Class | Module (due 9:30am) | Lab / Activity | Homework |
 |---|---|---|---|---|
-| Tue Dec 1 | **Class 24** — 🟧 *Together* — Types | [10.1 Types](modules/10.1-types-and-simply-typed-lambda-calculus.md) | Lab 10: Types | Released: HW 10: Types · **Late due:** [HW 09: Raskell](assignments/hw09.md) · 11:59pm |
+| Tue Dec 1 | **Class 24** — 🟧 *Together* — Types | [10.1 Types](modules/10.1-types-and-simply-typed-lambda-calculus.md) | Lab 10: Types | Released: [HW 10: Programs as Proofs](assignments/hw10.md) · **Late due:** [HW 09: Raskell](assignments/hw09.md) · 11:59pm |
 | Thu Dec 3 | **Class 25** — 🟪 *Flexible* — Types | [10.2 Curry–Howard](modules/10.2-curry-howard-programs-as-proofs.md) |  |  |
 
 ## Week 15 — December 7–10
 
 | Date | Class | Module (due 9:30am) | Lab / Activity | Homework |
 |---|---|---|---|---|
-| Mon Dec 7 | | | | **Due:** HW 10: Types · 11:59pm |
+| Mon Dec 7 | | | | **Due:** [HW 10: Programs as Proofs](assignments/hw10.md) · 11:59pm |
 | Tue Dec 8 | **Class 26** — 🟧 *Together* — Wrap up | 10.3 Types |  |  |
 | Thu Dec 10 | **Class 27** — 🟧 *Together* — Wrap up |  | 📝 **Quiz 4** |  |

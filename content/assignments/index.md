@@ -12,6 +12,7 @@ An overview of assignments will be posted here as they're published. To start:
 - [**HW 7: Discovering Monads by Building Interpreters**](hw07.md) — four versions of one tiny evaluator (plain, error-reporting, counting, tracing), then refactoring all four into monadic form to discover `pure` and `>>=` as the reusable plumbing.
 - [**HW 8: Lambda Calculus**](hw08.md) — comparisons, `Maybe`, lists, and binary trees encoded as functions, Fibonacci with no recursion, and the 3n + 1 step count built with `Y`, all in the `lc` interpreter.
 - [**HW 9: Raskell**](hw09.md) — extending the Raskell interpreter with arithmetic, conditionals, `let`, `map`, and `foldl`, then writing `filter`, `reverse`, and a Collatz program in Raskell itself.
+- [**HW 10: Propositions as Types, Programs as Proofs**](hw10.md) — proving theorems of constructive logic by writing Haskell: conjunction and disjunction as datatypes, implication as functions, negation via an empty type, and GHC's type checker as the proof checker.
 
 !!! note "Coming soon"
     The rest of the assignment list will be posted here as the semester develops. Assignments are submitted on Gradescope.
