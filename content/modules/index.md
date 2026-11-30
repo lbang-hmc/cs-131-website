@@ -19,6 +19,8 @@ An overview of course modules will be posted here as they're published. To start
 - [**08.3: Self-Application, Recursion, and Fixed Points**](08.3-self-application-recursion-fixed-points.md) — sets as functions, Russell's paradox as self-application, fixed points, the Y combinator, and recursion without names.
 - [**09.1: From Lambda Calculus to S-Expressions**](09.1-from-lambda-calculus-to-s-expressions.md) — from lambda calculus toward a Racket-like language: S-expressions as trees, quotation and the code/data distinction, building and inspecting lists with `cons`, `first`, and `rest`, and why `quote` and `if` are special forms.
 - [**09.2: Building a Small Lisp Interpreter**](09.2-building-a-small-lisp-interpreter.md) — how Raskell works: syntax (`SExpr`) versus runtime values (`Value`), the evaluator's rules, closures and application traced step by step, special forms, and three places a language feature can live.
+- [**10.1: Types and the Simply Typed Lambda Calculus**](10.1-types-and-simply-typed-lambda-calculus.md) — what a static type checker does and doesn't establish, typing contexts and judgments `Γ ⊢ e : τ`, the three rules (Var, Abs, App), building typing derivations, and why typing rules look like logic rules.
+- [**10.2: Curry–Howard — Programs as Proofs**](10.2-curry-howard-programs-as-proofs.md) — types as propositions and programs as proofs: functions as implications, `And`/`Or` as conjunction and disjunction, an empty type as falsehood, building proofs from type signatures with typed holes, and why `undefined` is not a proof.
 
 !!! note "Coming soon"
     The rest of the module list will be posted here as the semester develops.
