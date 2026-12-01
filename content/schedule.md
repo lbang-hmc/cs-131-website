@@ -127,5 +127,5 @@ See the syllabus's [Attendance](syllabus.md#attendance) section for the full pol
 | Date | Class | Module (due 9:30am) | Lab / Activity | Homework |
 |---|---|---|---|---|
 | Mon Dec 7 | | | | **Due:** [HW 10: Programs as Proofs](assignments/hw10.md) · 11:59pm |
-| Tue Dec 8 | **Class 26** — 🟧 *Together* — Wrap up | 10.3 Types |  |  |
+| Tue Dec 8 | **Class 26** — 🟧 *Together* — Wrap up |  |  |  |
 | Thu Dec 10 | **Class 27** — 🟧 *Together* — Wrap up |  | 📝 **Quiz 4** |  |
