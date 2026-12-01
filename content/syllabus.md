@@ -271,80 +271,71 @@ If you are ever unsure whether a particular use is allowed, ask before using it.
 
 ### Grade Breakdown
 
-Your course grade is based on **2,970 points** across 51 submissions, in five categories:
+Your course grade is based on **2,480 points** across 43 submissions, in four categories:
 
 | Category | Count | Point value | Total points | Approx. share of grade |
 |----------|:-----:|:-----------:|:------------:|:----------------------:|
-| Homework | 12 | 100 each | 1,200 | 40.4% |
-| Module completions | 21 | 20 each | 420 | 14.1% |
-| Regular labs | 12 | 50 each | 600 | 20.2% |
-| Discussion labs | 2 | 75 each | 150 | 5.1% |
-| Quizzes | 4 | 150 each | 600 | 20.2% |
-| **Total** | **51** | — | **2,970** | **100%** |
+| Homework | 10 | 100 each | 1,000 | 40.3% |
+| Module completions | 19 | 20 each | 380 | 15.3% |
+| Labs | 10 | 50 each | 500 | 20.2% |
+| Quizzes | 4 | 150 each | 600 | 24.2% |
+| **Total** | **43** | — | **2,480** | **100%** |
 
 The itemized point values for each category are below.
 
-??? abstract "Homework — 1,200 points"
+??? abstract "Homework — 1,000 points"
     | Assignment | Points |
     |------------|:------:|
     | HW 01: peoPLe | 100 |
     | HW 02: FUNctional Programming | 100 |
-    | HW 03: Lists, Data Types, Stack Machines | 100 |
-    | HW 04: Little Languages (RegEx, Art) | 100 |
+    | HW 03: Lists, Datatypes, and a Stack Machine | 100 |
+    | HW 04: Little Languages (Random Art and Regular Expressions) | 100 |
     | HW 05: PicPlot Part 1: Compiling | 100 |
     | HW 06: PicPlot Part 2: Parsing | 100 |
     | HW 07: Discovering Monads by Building Interpreters | 100 |
-    | HW 08: Lambda Calc | 100 |
-    | HW 09: Raskell Eval | 100 |
-    | HW 10: Raskell Parser | 100 |
-    | HW 11: Types | 100 |
-    | HW 12: peoPLe | 100 |
-    | **Homework total** | **1,200** |
+    | HW 08: Lambda Calculus | 100 |
+    | HW 09: Raskell | 100 |
+    | HW 10: Programs as Proofs | 100 |
+    | **Homework total** | **1,000** |
 
-??? abstract "Module completions — 420 points"
+??? abstract "Module completions — 380 points"
     | Module | Points |
     |--------|:------:|
-    | Module 1.1: Intro / What is CS 131? | 20 |
-    | Module 2.1: Intro to Haskell | 20 |
-    | Module 2.2: Functional Programming and Higher-Order Functions | 20 |
-    | Module 3.1: FP, HOF, Lists | 20 |
-    | Module 3.2: Data Types | 20 |
-    | Module 4.1: Syntax / Semantics | 20 |
-    | Module 4.2: Eval / Interpretation | 20 |
-    | Module 5.1: Scope | 20 |
-    | Module 6.1: Parsing | 20 |
-    | Module 6.2: Parser Combinators | 20 |
+    | Module 1.1: Welcome to Programming Languages | 20 |
+    | Module 2.1: Introduction to Haskell and Functional Programming | 20 |
+    | Module 2.2: Functions = Values | 20 |
+    | Module 3.1: Lists, Tuples, Pattern Matching, and Parameterized Types | 20 |
+    | Module 3.2: Data Types, Pattern Matching, and Type Classes | 20 |
+    | Module 4.1: Code as Data, Evaluating Expressions | 20 |
+    | Module 4.2: Representing Functions | 20 |
+    | Module 5.1: Environments, Scope, and Closures | 20 |
+    | Module 6.1: From Source Text to Structure | 20 |
+    | Module 6.2: Practical Parsing with Parser Combinators | 20 |
     | Module 7.1: Functors | 20 |
     | Module 7.2: Monads | 20 |
-    | Module 8.1: Lambda Calculus | 20 |
-    | Module 8.2: Lambda Calculus | 20 |
-    | Module 8.3: Lambda Calculus | 20 |
-    | Module 9.1: LC → Raskell | 20 |
-    | Module 9.2: LC → Raskell | 20 |
-    | Module 10.1: Types | 20 |
-    | Module 10.2: Types | 20 |
-    | Module 10.3: Types | 20 |
-    | Module 14.1: peoPLe | 20 |
-    | **Module total** | **420** |
+    | Module 8.1: Lambda Calculus Foundations | 20 |
+    | Module 8.2: Encoding Data with Functions | 20 |
+    | Module 8.3: Self-Application, Recursion, and Fixed Points | 20 |
+    | Module 9.1: From Lambda Calculus to S-Expressions | 20 |
+    | Module 9.2: Building a Small Lisp Interpreter | 20 |
+    | Module 10.1: Types and the Simply Typed Lambda Calculus | 20 |
+    | Module 10.2: Curry–Howard: Programs as Proofs | 20 |
+    | **Module total** | **380** |
 
-??? abstract "Labs — 750 points"
+??? abstract "Labs — 500 points"
     | Lab | Points |
     |-----|:------:|
-    | Lab 01: Server / Course Workflow | 50 |
-    | Lab 02: Haskell and GHCi | 50 |
-    | Lab 03: Functional Programming | 50 |
-    | Lab 04: Eval ASTs | 50 |
+    | Lab 01: Getting Connected and Running Haskell | 50 |
+    | Lab 02: GHCi Basics | 50 |
+    | Lab 03: Tuples, Stacks, and Currying | 50 |
+    | Lab 04: Boolean Expressions | 50 |
     | Lab 05: PicPlot | 50 |
-    | Lab 06: Parsing | 50 |
-    | Lab 07: Monads | 50 |
-    | Lab 08: Lambda Calculus | 50 |
-    | Lab 09: S-Expressions (Raskell) | 50 |
-    | Lab 10: Parsing S-Expressions | 50 |
-    | Lab 11: Types | 50 |
-    | Lab 12: peoPLe | 50 |
-    | Discussion Lab 01 | 75 |
-    | Discussion Lab 02 | 75 |
-    | **Lab total** | **750** |
+    | Lab 06: A First Look at Parsing piq | 50 |
+    | Lab 07: From Higher-Order Functions to Monads | 50 |
+    | Lab 08: Lambda Calculus Encodings | 50 |
+    | Lab 09: Exploring Raskell | 50 |
+    | Lab 10: Programs as Proofs | 50 |
+    | **Lab total** | **500** |
 
 ??? abstract "Quizzes — 600 points"
     | Quiz | Points |
@@ -370,9 +361,9 @@ If you need to miss a required class, please let us know via the [excused absenc
 
 You'll work through online modules outside of class. Each module includes exercises graded on a credit/no-credit basis — you get full points for a good-faith effort. Answers do not need to be correct.
 
-### Lab / Discussion Completion
+### Lab Completion
 
-Some class sessions have required discussions or programming labs with a deliverable submitted to Gradescope. Graded for completion only, not correctness.
+Some class sessions have a programming lab with a deliverable submitted to Gradescope. Graded for completion only, not correctness.
 
 ### Homework
 
