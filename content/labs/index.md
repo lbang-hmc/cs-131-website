@@ -11,6 +11,7 @@ Labs are in-class, hands-on sessions — mostly working directly in `ghci`, with
 - [**Lab 7: From Higher-Order Functions to Monads**](lab07.md) — a staircase from higher-order functions and pointfree style through composition and `fmap` to `>>=`, then one stack-calculator program rewritten three ways until the homemade combinator turns out to be a monad.
 - [**Lab 8: Lambda Calculus Encodings**](lab08.md) — writing `IsNil`, `Head`, and `Tail` for tagged lists and `Plus`, `Times`, and Kleene's predecessor for Church numerals in the `lc` interpreter, with the encodings HW 08 builds on.
 - [**Lab 9: Exploring Raskell**](lab09.md) — running the Raskell interpreter next to Racket, tracing a program through its parser and evaluator, and implementing `rest`.
+- [**Lab 10: Programs as Proofs, a Short Haskell Warmup**](lab10.md) — using typed holes and GHC's error messages to write four small functions over `And`, `Or`, and `Not`, the same types HW 10 uses to prove theorems.
 
 !!! note "Coming soon"
     Labs will be posted here as the semester develops. Each one will be linked from the [schedule](../schedule.md) on the day it runs.
