@@ -8,6 +8,8 @@ In [HW 10](../assignments/hw10.md), you'll be given Haskell type signatures and 
 
 This lab needs very little formal logic. You'll practice using Haskell types as instructions for what code to write, with four short functions, and you'll let GHC's error messages help. If some of Modules 10.1 and 10.2 still feels unfamiliar, this lab is meant to be a practical way in.
 
+You won't really care what these functions compute. The goal is to see that the types work as logic. Each type signature is a proposition, and it tells you what you need to write. Think of the function body as instructions for a proof that ends with the proposition you want. Once GHC accepts the function, you've proved that proposition. Running a function in ghci only shows that it behaves the way you expect. The proof itself is already done.
+
 ## Objectives
 
 - Read a type like `p -> q -> And p q` as a description of what evidence you have and what you need to build.
@@ -132,8 +134,8 @@ makeBoth p q = _
 
 You have one `p` and one `q`. Which constructor takes those two values and makes `And p q`?
 
-!!! example "Try it in ghci"
-    After `:r`, run:
+!!! example "Optional: run it in ghci"
+    Once `makeBoth` type-checks, you've proved that from `p` and `q` you can get `p AND q`. Running it is just a way to see the evidence you built. After `:r`, run:
 
     ```haskell
     makeBoth 7 True
@@ -154,7 +156,7 @@ Ordinary function application is already a logical inference rule: if you have a
 !!! tip "Fill in part of the hole"
     You can fill a hole a little at a time. Try writing `And p _` and reloading. GHC now reports a smaller hole, and tells you exactly what type is still missing.
 
-!!! example "Try it in ghci"
+!!! example "Optional: run it in ghci"
     ```haskell
     applyAndRemember length "cat"
     -- Expected: And "cat" 3
@@ -174,7 +176,7 @@ An `Or p p` contains either a left `p` or a right `p`. Because both sides have t
 
 Don't delete either pattern. A function that handles only one constructor is incomplete.
 
-!!! example "Try it in ghci"
+!!! example "Optional: run it in ghci"
     Try **both** of these:
 
     ```haskell
@@ -198,7 +200,7 @@ Expand `Not p`, in your head, on paper, or by writing the expanded type as a com
 
 You don't need to construct `F` yourself. Use the evidence you're given to get there.
 
-There's no concrete example to run for this one. A total program can't supply both a genuine value of an arbitrary proposition `p` and a genuine proof of `Not p`. Here, a successful type check is the test.
+There's no concrete example to run for this one. A total program can't supply both a genuine value of an arbitrary proposition `p` and a genuine proof of `Not p`. That's fine: just like the other three, the type check is the proof.
 
 !!! tip "Write the type out in full"
     GHC keeps the name `Not` in its messages, so the hole tells you `notP :: Not p`. Written out in full, the type you're implementing is:
@@ -225,6 +227,8 @@ This checks the file without building a program. When everything is right, the o
 [1 of 1] Compiling Lab10            ( Lab10.hs, nothing )
 ```
 
+That line is all you need. GHC has accepted every function, which means you've proved every proposition in the file.
+
 If a hole is left, you'll see a `Found hole` error, and if a pattern is missing, you'll see an error about non-exhaustive patterns. The check covers types and missing patterns. It does not check whether arbitrary Haskell code terminates.
 
 For this lab and HW 10, **don't use** `undefined`, `error`, infinite recursion, exceptions, or other ways to fake a value of the requested type. Build your solutions only from the arguments, constructors, pattern matching, function application, and similar pure, terminating expressions. That restriction is what makes these small Haskell functions genuine constructive proofs.
@@ -250,7 +254,7 @@ This time the two sides of the `Or` may have **different** types. You're given a
 
 The idea to notice: to use evidence for an OR, you must be ready for either case.
 
-!!! example "Try it in ghci"
+!!! example "Optional: run it in ghci"
     Both functions have to produce the same type `r`. Here both produce an `Int`:
 
     ```haskell
