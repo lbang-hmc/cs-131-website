@@ -194,7 +194,7 @@ reachFalse :: p -> Not p -> F
 reachFalse p notP = _
 ```
 
-Expand `Not p` in your head. Your second parameter is really a function of type `p -> F`. You have a value of type `p` as the first parameter.
+Expand `Not p`, in your head, on paper, or by writing the expanded type as a comment in `Lab10.hs`. Your second parameter is really a function of type `p -> F`. You have a value of type `p` as the first parameter.
 
 You don't need to construct `F` yourself. Use the evidence you're given to get there.
 
