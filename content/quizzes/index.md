@@ -28,5 +28,10 @@ To help you prepare, here's a set of practice problems covering the same materia
 
 - [**Quiz 3 Practice Problems (PDF)**](files/cs131_quiz3_practice.pdf)
 
-!!! note "More quizzes coming soon"
-    Practice problems for Quiz 4 will be posted here as the semester develops.
+## Quiz 4 — Dec 10
+
+Quiz 4 covers Modules 9–10: S-expressions, quotation, and special forms; the Raskell interpreter from Lab 9 and HW 9; types, typing contexts, and typing derivations in the simply typed lambda calculus; and the Curry–Howard correspondence from Lab 10 and HW 10.
+
+To help you prepare, here's a set of practice problems covering the same material (ungraded, optional, solutions not included):
+
+- [**Quiz 4 Practice Problems (PDF)**](files/cs131_quiz4_practice.pdf)
